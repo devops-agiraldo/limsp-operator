@@ -1,23 +1,23 @@
 apiVersion: v1
 entries:
-  limsp-crd:
-  - apiVersion: v2
-    appVersion: "1.0"
-    created: "2025-09-09T18:11:34.20246095+02:00"
-    description: CRDs necesarios para el Operator LIMSP
-    digest: 2f81aba866505149e7b8c61628d42611d63f4be9c6e04753203b41c3c28a5e0f
-    name: limsp-crd
-    urls:
-    - https://devops-agiraldo.github.io/limsp-operator/limsp-crd-0.1.0.tgz
-    version: 0.1.0
   limsp-operator:
   - apiVersion: v2
     appVersion: "1.0"
-    created: "2025-09-09T18:11:34.202794442+02:00"
-    description: Operator LIMSP que gestiona el ciclo de vida de la plataforma
-    digest: 66f5db8df4537526876f84357e607714388073c630e40b374a2bcfd3b6131d84
+    created: "2025-09-09T21:55:05.976934527+02:00"
+    description: Instalacion CRDs Operator LIMSP
+    digest: a7852440ddf0602a036842258815e299ead3ec71e71011dca0ef308a605a021c
     name: limsp-operator
     urls:
     - https://devops-agiraldo.github.io/limsp-operator/limsp-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2025-09-09T18:11:34.202069175+02:00"
+  limsp-product:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2025-09-09T21:55:05.977152196+02:00"
+    description: Capa de despliegue de producto LIMSP sobre Operator
+    digest: c23dea417eab55088f0e494a706e3bfeef2f436ea753937177138ea341e3b05e
+    name: limsp-product
+    urls:
+    - https://devops-agiraldo.github.io/limsp-operator/limsp-product-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-09-09T21:55:05.976353004+02:00"
